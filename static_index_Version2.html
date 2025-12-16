@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Motor IA — demo</title>
+  <style>
+    body { font-family: system-ui, Arial; max-width: 800px; margin: 2rem auto; }
+    #chat { border: 1px solid #ddd; padding: 1rem; height: 60vh; overflow-y: auto; background: #fafafa; }
+    .msg { margin: 0.5rem 0; }
+    .user { text-align: right; color: #111; }
+    .agent { text-align: left; color: #0b5; white-space: pre-wrap; }
+    #controls { margin-top: 1rem; display:flex; gap: .5rem; }
+    textarea { flex:1; height: 3rem; }
+  </style>
+</head>
+<body>
+  <h2>Motor IA local — Demo</h2>
+  <div id="chat"></div>
+  <div id="controls">
+    <input id="username" placeholder="username (dev)" value="dev" />
+    <textarea id="text" placeholder="Escribe tu pregunta (p. ej. 'Muéstrame un ejemplo Luau para BindableEvent')"></textarea>
+    <button id="send">Enviar</button>
+  </div>
+  <div style="margin-top:.5rem;">
+    Feedback: <button id="fb1">1</button> <button id="fb3">3</button> <button id="fb5">5</button>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
